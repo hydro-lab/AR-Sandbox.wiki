@@ -39,3 +39,7 @@ Installation app was selected, rather than choosing to erase and reinstall, some
 Picture for the partition changes
 FATAL ERROR occurred
 --->restarted 
+
+DEV SDA WAS SELECTED
+slower installation 
+FATAL ERROR pop-up occurred. 
