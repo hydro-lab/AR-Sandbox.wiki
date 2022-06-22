@@ -42,4 +42,4 @@ FATAL ERROR occurred
 
 DEV SDA WAS SELECTED
 slower installation 
-FATAL ERROR pop-up occurred. 
+FATAL ERROR pop-up occurred. The computer was restartedb
